@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Valentine 💖</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="card">
+    <!-- Decorative hearts -->
+    <span class="heart h1">❤</span>
+    <span class="heart h2">❤</span>
+    <span class="heart h3">❤</span>
+
+    <img src="sad.gif" alt="cute cat" class="main-img" />
+
+    <h1>
+      Hmm… still thinking? 🤔<br />
+      I’m starting to fall for you…
+    </h1>
+
+    <div class="buttons">
+      <!-- YES is much bigger now -->
+      <button class="yes yes-2">Yes</button>
+      <button class="no">No</button>
+    </div>
+  </div>
+
+  <script>
+    // YES → final page (temporary)
+    document.querySelector(".yes").addEventListener("click", () => {
+      window.location.href = "final.html";
+    });
+
+    // NO → page 4
+    document.querySelector(".no").addEventListener("click", () => {
+      window.location.href = "page4.html";
+    });
+  </script>
+
+</body>
+</html>
